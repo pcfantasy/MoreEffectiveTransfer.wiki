@@ -1,5 +1,9 @@
 # This mod contains 4 matchoffer modes for user.
 
+**note1: Take industrial as an example，if building want to sell something, they will send outgoing offer. If buy something,**
+ **will send incoming offer.<br>**
+**note2: Take police server as an example，police car & station will send incoming offer, building with crime will send outgoing offer<br>**
+
 ## 1. Incoming only mode
 Incoming offer will search all outgoing offer, get the nearest offer to match.
 
