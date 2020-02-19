@@ -14,5 +14,15 @@ First **(one)** Incoming offer will search all outgoing offer, get the nearest o
 
 ## Note: Higher priority offer will be satisfy first.
 
+<br>
+<br>
 
-# This mod contains 4 matchoffer modes for user.
+# FIX UNROUTED TRANSFER MATCH function
+
+1. In previous description, we know that incoming and outgoing offer may always find the nearest to match.<br>
+2. But in some cases, the nearest incoming and outgoing building can not rearch each other(EG: one of the building`s road network is broken). <br>
+3. In this case, both building will always match, and can not start transfer.<br>
+4. In this case, you can enable FIX UNROUTED TRANSFER MATCH function. if detect this case, in next match, the two building will not match. <br>
+5. There is a UNROUTED TRANSFER MATCH list to store those UNROUTED case.<br>
+
+## Note: This Broken network is still very dangerous, if you have lots of buildings which can not reach another lots of buildings. UNROUTED TRANSFER MATCH list will be full and you will still see some buildings always get no transfer.
