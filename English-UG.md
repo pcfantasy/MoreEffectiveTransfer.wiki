@@ -3,6 +3,10 @@
 **note1: Take industrial as an example，if building want to sell something, they will send outgoing offer. If buy something,**
  **will send incoming offer.<br>**
 **note2: Take police server as an example，police car & station will send incoming offer, building with crime will send outgoing offer<br>**
+**note3: resource snow Park&RoadMaintenance use mode3.<br>**
+**note4: police dead fire taxi garbage suggest to use mode3 or 4(change them in mod option).<br>**
+**note5: garbagemove crimemove deadmove snowmove use mode2.<br>**
+**note6: other transfer will use vanilla mode.<br>**
 
 ## 1. Incoming only mode
 Incoming offer will search all outgoing offer, get the nearest offer to match.
