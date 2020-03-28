@@ -34,3 +34,11 @@ First **(one)** Incoming offer will search all outgoing offer, get the nearest o
 5. There is a UNROUTED TRANSFER MATCH list to store those UNROUTED case.<br>
 
 ## Note: This Broken network is still very dangerous, if you have lots of buildings which can not reach another lots of buildings. UNROUTED TRANSFER MATCH list will be full and you will still see some buildings always get no transfer.
+
+
+# Advanced warehouse
+
+1. Warehouse first, offer will first consider warehouse as highest priority.<br>
+2. Control Warehouse with outside, when set warehouse(empty or fullfill), warehouse can not transfer from/to outside<br>
+3. Force Warehouse as a relay bettween I&C building and outside. I&C buildingcan not transfer from/to outside。<br>
+4. Fix Warehouse Spawn and Unspawn position.<br>
