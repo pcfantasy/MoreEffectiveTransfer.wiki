@@ -1,12 +1,12 @@
 # This mod contains 4 matchoffer modes for user.
 
-**note1: Take industrial as an example，if building want to sell something, they will send outgoing offer. If buy something,**
+**Note1: Take industrial as an example，if building want to sell something, they will send outgoing offer. If buy something,**
  **will send incoming offer.<br>**
-**note2: Take police server as an example，police car & station will send incoming offer, building with crime will send outgoing offer<br>**
-**note3: resource snow Park&RoadMaintenance use mode3.<br>**
-**note4: police dead fire taxi garbage suggest to use mode4.<br>**
-**note5: garbagemove crimemove deadmove snowmove use mode2.<br>**
-**note6: other transfer will use vanilla mode.<br>**
+**Note2: Take police server as an example，police car & station will send incoming offer, building with crime will send outgoing offer<br>**
+**Note3: resource snow Park&RoadMaintenance use mode3.<br>**
+**Note4: police dead fire taxi garbage suggest to use mode4.<br>**
+**Note5: garbagemove crimemove deadmove snowmove use mode2.<br>**
+**Note6: other transfer will use vanilla mode.<br>**
 
 ## 1. Incoming only mode
 Incoming offer will search all outgoing offer, get the nearest offer to match.
@@ -41,3 +41,4 @@ First **(one)** Incoming offer will search all outgoing offer, get the nearest o
 1. Warehouse first, offer will first consider warehouse as highest priority.<br>
 2. Force Warehouse as a relay bettween I&C building and outside. I&C buildingcan not transfer from/to outside。<br>
 3. Fix Warehouse Spawn and Unspawn position.<br>
+4. Apply Advanced balance strategy for warehouse. When warehouse is in balanced mode, warehouse can only tranfer from/to local building.<br>
