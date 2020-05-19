@@ -41,4 +41,4 @@ First **(one)** Incoming offer will search all outgoing offer, get the nearest o
 1. Warehouse first, offer will first consider warehouse as highest priority.<br>
 2. Force Warehouse as a relay bettween I&C building and outside. I&C buildingcan not transfer from/to outside。<br>
 3. Fix Warehouse Spawn and Unspawn position.<br>
-4. Apply Advanced balance strategy for warehouse. When warehouse is in balanced mode, warehouse can only tranfer from/to local building.<br>
+4. Apply Advanced balance strategy for warehouse. When warehouse is in balanced mode, warehouse will reserve some cargo trucks to tranfer to local building.<br>
