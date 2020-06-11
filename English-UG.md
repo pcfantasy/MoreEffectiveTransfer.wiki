@@ -39,6 +39,5 @@ First **(one)** Incoming offer will search all outgoing offer, get the nearest o
 # Advanced warehouse
 
 1. Warehouse first, offer will first consider warehouse as highest priority.<br>
-2. Force Warehouse as a relay bettween I&C building and outside. I&C building can not transfer from/to outside, only warehouse can transfer from/to outside<br>
-3. Fix Warehouse Spawn and Unspawn position.<br>
-4. Reserve some warehouse cargo for inner-city transfer. warehouse will reserve some cargo trucks for local transfer.<br>
+2. Fix Warehouse Spawn and Unspawn position.<br>
+3. Reserve some warehouse cargo for inner-city transfer. warehouse will reserve some cargo trucks for local transfer.<br>
